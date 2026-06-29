@@ -1,0 +1,10 @@
+{
+    cmdlines = {
+        "xmake ",
+        [[xmake lua C:\Users\dijunkun\xmake\modules\private\utils\statistics.lua]],
+        "xmake ",
+        "xmake b -vy p2p_imgui",
+        "xmake b -vy p2p_imgui",
+        "xmake r p2p_imgui"
+    }
+}

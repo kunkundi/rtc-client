@@ -1,0 +1,100 @@
+{
+    imgui = {
+        __requirestr = "imgui v1.92.6",
+        __requireconfs = {
+            configs = {
+                opengl3 = true,
+                sdl3 = true
+            }
+        },
+        syslinks = {
+            "imm32",
+            "user32",
+            "gdi32",
+            "winmm",
+            "ole32",
+            "oleaut32",
+            "version",
+            "uuid",
+            "advapi32",
+            "setupapi",
+            "shell32"
+        },
+        libfiles = {
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987\lib\imgui.lib]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\l\libsdl3\3.4.2\d0143d62a97b41c9b89bac01ffa6185e\lib\SDL3-static.lib]]
+        },
+        links = {
+            "imgui",
+            "SDL3-static"
+        },
+        __enabled = true,
+        static = true,
+        linkdirs = {
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987\lib]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\l\libsdl3\3.4.2\d0143d62a97b41c9b89bac01ffa6185e\lib]]
+        },
+        sysincludedirs = {
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987\include]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987\include\imgui]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987\include\backends]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987\include\misc\cpp]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\l\libsdl3\3.4.2\d0143d62a97b41c9b89bac01ffa6185e\include]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\o\opengl-headers\2024.01.04\5c160b189b0f44b7b5a264574cabe9fc\include]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\e\egl-headers\2023.12.16\2edf6706c2074d9ca82a537077de57d7\include]]
+        },
+        license = "MIT",
+        installdir = [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987]],
+        version = "v1.92.6",
+        envs = {
+            PATH = {
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\ninja\v1.13.1\fd5a0995dca64146a4f4c4dbff879aad\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\c\cmake\4.2.3\674adf9609f646bc9f678b5e946b080a\bin]]
+            }
+        }
+    },
+    nanopb = {
+        __requirestr = "nanopb 0.4.9",
+        __requireconfs = {
+            configs = {
+                generator = true
+            }
+        },
+        libfiles = [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499\lib\protobuf-nanopb.lib]],
+        links = "protobuf-nanopb",
+        __enabled = true,
+        static = true,
+        linkdirs = [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499\lib]],
+        envs = {
+            PYTHONPATH = {
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499\lib\site-packages]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\python\3.13.11\7b6da8a1c34540cba3d53902474e0538\Lib\site-packages]]
+            },
+            PATH = {
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\ninja\v1.13.1\fd5a0995dca64146a4f4c4dbff879aad\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\c\cmake\4.2.3\674adf9609f646bc9f678b5e946b080a\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\protobuf-cpp\33.2\61e36e83b75443aba2c9572e7e025c18\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\protoc\latest\10253c39aca14760ae4382272800b680\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\python\3.13.11\7b6da8a1c34540cba3d53902474e0538\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\python\3.13.11\7b6da8a1c34540cba3d53902474e0538\bin]],
+                [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\python\3.13.11\7b6da8a1c34540cba3d53902474e0538\Scripts]]
+            }
+        },
+        license = "zlib",
+        installdir = [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499]],
+        version = "0.4.9",
+        sysincludedirs = {
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499\include]],
+            [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499\include\nanopb]]
+        }
+    },
+    asio = {
+        __requirestr = "asio 1.32.0",
+        sysincludedirs = [[C:\Users\dijunkun\AppData\Local\.xmake\packages\a\asio\1.32.0\f329d78ea5df44bb9a7de10b13695517\include]],
+        __enabled = true,
+        installdir = [[C:\Users\dijunkun\AppData\Local\.xmake\packages\a\asio\1.32.0\f329d78ea5df44bb9a7de10b13695517]],
+        version = "1.32.0",
+        license = "BSL-1.0"
+    }
+}

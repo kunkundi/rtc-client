@@ -1,0 +1,44 @@
+[W][20260629-160419.389][rtc.cpp:48][rtc_agent]:use_NVENC=true but CUDA/NVENC runtime is unavailable, fallback to builtin video encoder
+[I][20260629-160419.397][rtc_connection_manager.cpp:204][rtc_agent]:Use builtin video encoder.
+[I][20260629-160419.397][rtc_connection_manager.cpp:220][rtc_agent]:Use builtin video decoder.
+[I][20260629-160419.406][rtc_connection_manager.cpp:494][rtc_agent]:Websocket client is connecting...
+[I][20260629-160419.511][rtc_connection_manager.cpp:315][rtc_agent]:Websocket onopen, remote peer: 120.55.189.142:9090
+[I][20260629-160421.586][rtc_connection_manager.cpp:744][rtc_agent]:Http client open room by sessionid: 1793, roomid: zhejianglab, room type: VideoBroadcasting
+[I][20260629-160421.809][rtc_connection_manager.cpp:762][rtc_agent]:Http client open room, error code: 0, error message: OK
+[I][20260629-160421.925][observer.hpp:34][rtc_agent]:[WEBRTC] On signaling change, new state: HaveRemoteOffer
+[I][20260629-160421.977][observer.hpp:39][rtc_agent]:[WEBRTC] On add stream, streamid: merged_image
+[I][20260629-160421.977][observer.hpp:249][rtc_agent]:[WEBRTC] Set remote SDP on complete, error message: 
+[I][20260629-160421.982][observer.hpp:213][rtc_agent]:[WEBRTC] Create SDP on success, sessionid: 1993102806652549967, session version: 2
+[W][20260629-160421.982][rtc_connection_manager.cpp:1901][rtc_agent]:Add PeerConnection <1789><000001486664D4E0> to manager map
+[I][20260629-160421.994][observer.hpp:34][rtc_agent]:[WEBRTC] On signaling change, new state: Stable
+[I][20260629-160422.304][observer.hpp:93][rtc_agent]:[WEBRTC] On renegotiation needed
+[I][20260629-160422.304][observer.hpp:235][rtc_agent]:[WEBRTC] Set SDP on success
+[I][20260629-160422.304][observer.hpp:103][rtc_agent]:[WEBRTC] On ICE gathering change, new state: IceGatheringGathering
+[I][20260629-160422.304][observer.hpp:117][rtc_agent]:[WEBRTC] On standardized iceconnection change, new state: IceConnectionChecking
+[I][20260629-160422.304][observer.hpp:153][rtc_agent]:[WEBRTC] On connection change, new state: Connecting
+[I][20260629-160422.306][rtc_connection.cpp:500][rtc_agent]:P2P state changed, local sessionid: 1793, remote sessionid: 1789, state: 1
+[I][20260629-160422.307][observer.hpp:117][rtc_agent]:[WEBRTC] On standardized iceconnection change, new state: IceConnectionConnected
+[I][20260629-160422.377][observer.hpp:153][rtc_agent]:[WEBRTC] On connection change, new state: Connected
+[I][20260629-160422.377][rtc_connection.cpp:500][rtc_agent]:P2P state changed, local sessionid: 1793, remote sessionid: 1789, state: 2
+[I][20260629-160422.377][rtc_connection_manager.cpp:1627][rtc_agent]:[Stats] P2P Connected, netstats_report: 0, stats_report_inited: 0
+[I][20260629-160422.379][rtc_connection_manager.cpp:1669][rtc_agent]:[Stats] Registering receiver: sourceid=merged_image, ssrc=2454028541
+[I][20260629-160422.417][observer.hpp:86][rtc_agent]:[WEBRTC] On data channel, id: 1, label: datachannel, protocol: 
+[I][20260629-160422.418][observer.hpp:86][rtc_agent]:[WEBRTC] On data channel, id: 3, label: vision.detect.v1, protocol: 
+[I][20260629-160422.420][rtc_connection.cpp:525][rtc_agent]:Data channel state changed, local sessionid: 1793, remote sessionid: 1789, state: 1
+[I][20260629-160422.420][rtc_connection.cpp:525][rtc_agent]:Data channel state changed, local sessionid: 1793, remote sessionid: 1789, state: 1
+[I][20260629-160423.950][rtc_connection_manager.cpp:893][rtc_agent]:Http client leave room by sessionid: 1793
+[I][20260629-160423.963][rtc_connection_manager.cpp:908][rtc_agent]:Http client leave room, error code: 0, error message: OK
+[W][20260629-160423.963][rtc_connection_manager.cpp:244][rtc_agent]:Close peer connection <1789>
+[I][20260629-160423.965][observer.hpp:153][rtc_agent]:[WEBRTC] On connection change, new state: Closed
+[I][20260629-160423.965][observer.hpp:34][rtc_agent]:[WEBRTC] On signaling change, new state: Closed
+[I][20260629-160424.002][rtc_connection.cpp:500][rtc_agent]:P2P state changed, local sessionid: 1793, remote sessionid: 1789, state: 5
+[I][20260629-160424.003][rtc_connection.cpp:212][rtc_agent]:[WEBRTC] Data channel (datachannel) on state change, new state: closed, error msg: Transport channel closed
+[I][20260629-160424.003][rtc_connection.cpp:525][rtc_agent]:Data channel state changed, local sessionid: 1793, remote sessionid: 1789, state: 3
+[I][20260629-160424.003][rtc_connection.cpp:212][rtc_agent]:[WEBRTC] Data channel (datachannel) on state change, new state: closed, error msg: Transport channel closed
+[I][20260629-160424.003][rtc_connection.cpp:525][rtc_agent]:Data channel state changed, local sessionid: 1793, remote sessionid: 1789, state: 3
+[I][20260629-160424.004][rtc_connection.cpp:212][rtc_agent]:[WEBRTC] Data channel (vision.detect.v1) on state change, new state: closed, error msg: Transport channel closed
+[I][20260629-160424.004][rtc_connection.cpp:525][rtc_agent]:Data channel state changed, local sessionid: 1793, remote sessionid: 1789, state: 3
+[I][20260629-160424.004][rtc_connection.cpp:212][rtc_agent]:[WEBRTC] Data channel (vision.detect.v1) on state change, new state: closed, error msg: Transport channel closed
+[I][20260629-160424.004][rtc_connection.cpp:525][rtc_agent]:Data channel state changed, local sessionid: 1793, remote sessionid: 1789, state: 3
+[I][20260629-160424.004][rtc_connection_manager.cpp:893][rtc_agent]:Http client leave room by sessionid: 1793
+[I][20260629-160424.023][rtc_connection_manager.cpp:908][rtc_agent]:Http client leave room, error code: 0, error message: OK

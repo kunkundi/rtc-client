@@ -1,0 +1,16 @@
+{
+    enable_cuda = {
+        showmenu = true,
+        __scriptdir = [[E:\SourceCode\rtc-client\xmake]],
+        default = true,
+        __sourceinfo_default = { },
+        __sourceinfo_showmenu = { },
+        __sourceinfo_description = {
+            ["Enable CUDA support"] = {
+                file = [[.\xmake\options.lua]],
+                line = 18
+            }
+        },
+        description = "Enable CUDA support"
+    }
+}

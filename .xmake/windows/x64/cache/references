@@ -1,0 +1,13 @@
+{
+    packages = {
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\e\egl-headers\2023.12.16\2edf6706c2074d9ca82a537077de57d7]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\o\opengl-headers\2024.01.04\5c160b189b0f44b7b5a264574cabe9fc]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\l\libsdl3\3.4.2\d0143d62a97b41c9b89bac01ffa6185e]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\i\imgui\v1.92.6\ccd25677c58849c79ae3ab0e71b03987]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\a\asio\1.32.0\f329d78ea5df44bb9a7de10b13695517]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\a\abseil\20260107.1\07c5fe9fb32b431f8eee66486cbafe8a]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\protobuf-cpp\33.2\61e36e83b75443aba2c9572e7e025c18]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\p\protoc\latest\10253c39aca14760ae4382272800b680]],
+        [[C:\Users\dijunkun\AppData\Local\.xmake\packages\n\nanopb\0.4.9\797a043d7ec74c5ca08ab15c9ef95499]]
+    }
+}

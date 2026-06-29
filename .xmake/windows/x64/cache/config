@@ -1,0 +1,34 @@
+{
+    options = {
+        mode = "release",
+        arch = "x64"
+    },
+    mtimes = {
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_sizeof.lua"] = 1774305506,
+        ["xmake.lua"] = 1782719903,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_csnippets.lua"] = 1774305506,
+        ["xmake\\platform.lua"] = 1782720057,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_syslinks.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_ctypes.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cincludes.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cxxfuncs.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cxxincludes.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cflags.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cxxsnippets.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_links.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_macros.lua"] = 1774305506,
+        ["xmake\\targets\\p2p_imgui.lua"] = 1782719982,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cxxflags.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cxxtypes.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_bigendian.lua"] = 1774305506,
+        ["xmake\\targets\\headless.lua"] = 1782720004,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_cfuncs.lua"] = 1774305506,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\check_features.lua"] = 1774305506,
+        ["xmake\\options.lua"] = 1782719926,
+        ["xmake\\yolo.lua"] = 1782719972,
+        ["C:\\Users\\dijunkun\\xmake\\includes\\check\\xmake.lua"] = 1774305506,
+        ["xmake\\dependencies.lua"] = 1782719964,
+        ["xmake\\encoders.lua"] = 1782719950
+    },
+    recheck = false
+}
